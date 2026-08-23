@@ -1,0 +1,7 @@
+features,model,macro_f1,weighted_f1
+TF-IDF,Linear SVM,0.888,0.917
+TF-IDF,Logistic Regression,0.8689,0.8996
+BoW,Logistic Regression,0.8652,0.8941
+BoW,Linear SVM,0.8555,0.8922
+BoW,Naive Bayes,0.7353,0.8194
+TF-IDF,Naive Bayes,0.5588,0.7127
